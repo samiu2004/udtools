@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR / Barcode Scanner | UD Marketing Tools</title>
+  <meta name="description" content="Scan QR codes and supported barcodes directly in your browser with camera access on mobile and desktop." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/html5-qrcode" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">Back to Tools</a>
+        <a href="qr-code-generator.html" class="btn btn-primary">Open Generator</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Utility Tool</span>
+        <h1>Scan QR codes and supported barcodes from your camera.</h1>
+        <p>
+          Use your mobile or desktop camera to scan QR codes, product barcodes, and campaign codes directly in the browser.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <div class="tool-panel-head">
+              <h2>Scanner</h2>
+              <p class="muted">
+                Start the camera, point it at a QR code or barcode, and the result will appear below.
+              </p>
+            </div>
+
+            <div class="scanner-actions">
+              <button id="startScannerBtn" class="btn btn-primary" type="button">Start Scanner</button>
+              <button id="stopScannerBtn" class="btn btn-secondary" type="button">Stop Scanner</button>
+              <button id="copyResultBtn" class="btn btn-secondary" type="button">Copy Result</button>
+            </div>
+
+            <div id="reader" class="scanner-box"></div>
+
+            <div class="result-panel">
+              <label for="scanResult">Scanned result</label>
+              <textarea id="scanResult" class="tool-input" rows="5" placeholder="Your scanned result will appear here..." readonly></textarea>
+            </div>
+
+            <div class="result-panel">
+              <label for="scanType">Detected format</label>
+              <input id="scanType" class="tool-input" type="text" placeholder="QR code or barcode format will appear here..." readonly />
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>How to use</h3>
+            <ul class="list-clean">
+              <li>Open the page on a device with a camera.</li>
+              <li>Tap Start Scanner and allow camera access.</li>
+              <li>Point the camera steadily at a code.</li>
+              <li>Copy the result after a successful scan.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Works best when</h3>
+            <ul class="list-clean">
+              <li>The site is opened over HTTPS.</li>
+              <li>The code is well lit and clearly visible.</li>
+              <li>The camera is kept steady for a moment.</li>
+              <li>You test on mobile for real-world scanning.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="qr-code-generator.html">QR Code Generator</a></li>
+              <li><a class="mini-link" href="utm-builder.html">UTM Builder</a></li>
+              <li><a class="mini-link" href="cpc-roas-calculator.html">CPC &amp; ROAS Calculator</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card card-pad soft-card">
+            <h3>Campaign testing</h3>
+            <p class="muted">Use the scanner to test printed QR codes before launching flyers, banners, or posters.</p>
+          </article>
+
+          <article class="card card-pad soft-card">
+            <h3>Product lookup</h3>
+            <p class="muted">Scan a barcode and copy the result for product identification or workflow testing.</p>
+          </article>
+
+          <article class="card card-pad soft-card">
+            <h3>Browser-based flow</h3>
+            <p class="muted">This works in the browser and does not require a dedicated native app for basic scanning.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Related Tools</h4>
+        <ul>
+          <li><a href="qr-code-generator.html">QR Code Generator</a></li>
+          <li><a href="utm-builder.html">UTM Builder</a></li>
+          <li><a href="cpc-roas-calculator.html">CPC &amp; ROAS Calculator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    let scannerInstance = null;
+    let scannerRunning = false;
+
+    const startScannerBtn = document.getElementById('startScannerBtn');
+    const stopScannerBtn = document.getElementById('stopScannerBtn');
+    const copyResultBtn = document.getElementById('copyResultBtn');
+    const scanResult = document.getElementById('scanResult');
+    const scanType = document.getElementById('scanType');
+
+    function onScanSuccess(decodedText, decodedResult) {
+      scanResult.value = decodedText || '';
+      scanType.value = decodedResult && decodedResult.result && decodedResult.result.format
+        ? decodedResult.result.format.formatName || 'Detected'
+        : 'Detected';
+
+      if (navigator.vibrate) {
+        navigator.vibrate(120);
+      }
+    }
+
+    function onScanFailure() {}
+
+    async function startScanner() {
+      if (scannerRunning) return;
+
+      if (typeof Html5Qrcode === 'undefined') {
+        alert('Scanner library failed to load. Check your internet connection and reload the page.');
+        return;
+      }
+
+      scannerInstance = new Html5Qrcode('reader');
+
+      try {
+        await scannerInstance.start(
+          { facingMode: 'environment' },
+          {
+            fps: 10,
+            qrbox: { width: 250, height: 250 },
+            aspectRatio: 1.333334
+          },
+          onScanSuccess,
+          onScanFailure
+        );
+        scannerRunning = true;
+      } catch (error) {
+        try {
+          await scannerInstance.start(
+            { facingMode: 'user' },
+            {
+              fps: 10,
+              qrbox: { width: 250, height: 250 },
+              aspectRatio: 1.333334
+            },
+            onScanSuccess,
+            onScanFailure
+          );
+          scannerRunning = true;
+        } catch (fallbackError) {
+          alert('Could not start camera scanner. Please allow camera access and test on HTTPS.');
+        }
+      }
+    }
+
+    async function stopScanner() {
+      if (!scannerInstance || !scannerRunning) return;
+
+      try {
+        await scannerInstance.stop();
+        await scannerInstance.clear();
+      } catch (error) {
+      }
+
+      scannerRunning = false;
+    }
+
+    async function copyResult() {
+      const value = scanResult.value.trim();
+      if (!value) {
+        alert('No scanned result to copy yet.');
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(value);
+        copyResultBtn.textContent = 'Copied';
+        setTimeout(() => {
+          copyResultBtn.textContent = 'Copy Result';
+        }, 1400);
+      } catch (error) {
+        alert('Could not copy automatically. Please copy the result manually.');
+      }
+    }
+
+    startScannerBtn.addEventListener('click', startScanner);
+    stopScannerBtn.addEventListener('click', stopScanner);
+    copyResultBtn.addEventListener('click', copyResult);
+
+    window.addEventListener('beforeunload', () => {
+      if (scannerInstance && scannerRunning) {
+        scannerInstance.stop().catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>

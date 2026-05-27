@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readability Checker | UD Marketing Tools</title>
+  <meta name="description" content="Use the UD Marketing Tools readability checker to estimate reading ease, grade level, sentence length, and clarity for your writing." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">All Tools</a>
+        <a href="keyword-density-checker.html" class="btn btn-primary">Next Tool</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Content Quality Tool</span>
+        <h1>Readability Checker</h1>
+        <p>
+          Paste your text to estimate readability, sentence complexity, and reading grade level.
+          This helps you write more clearly for blog readers, customers, students, and broader online audiences.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <h2>Check your text clarity</h2>
+            <p class="muted">The tool updates automatically while you type or paste text.</p>
+
+            <div class="form-group">
+              <label for="readabilityText">Your text</label>
+              <textarea id="readabilityText" class="tool-input" placeholder="Paste your article, paragraph, or page copy here..."></textarea>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="clearBtn" class="btn btn-secondary" type="button">Clear Text</button>
+              <button id="sampleBtn" class="btn btn-primary" type="button">Load Example</button>
+            </div>
+
+            <div class="results-grid">
+              <div class="result-box">
+                <strong id="easeScore">0</strong>
+                <span>Reading ease</span>
+              </div>
+              <div class="result-box">
+                <strong id="gradeLevel">0</strong>
+                <span>Estimated grade level</span>
+              </div>
+              <div class="result-box">
+                <strong id="wordCount">0</strong>
+                <span>Words</span>
+              </div>
+              <div class="result-box">
+                <strong id="sentenceCount">0</strong>
+                <span>Sentences</span>
+              </div>
+              <div class="result-box">
+                <strong id="avgSentenceLength">0</strong>
+                <span>Avg. words / sentence</span>
+              </div>
+              <div class="result-box">
+                <strong id="syllableCount">0</strong>
+                <span>Syllables</span>
+              </div>
+              <div class="result-box">
+                <strong id="difficultyLabel">-</strong>
+                <span>Difficulty</span>
+              </div>
+              <div class="result-box">
+                <strong id="readingTip">-</strong>
+                <span>Quick tip</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>How to read the result</h2>
+            <p>
+              Higher reading ease scores usually mean the content is easier to understand, while lower scores usually mean the writing is more difficult. Grade level gives a rough estimate of how advanced the writing feels for a reader. [web:192][web:194]
+            </p>
+            <div class="example-box">
+              If your text has a low reading ease and very long average sentence length, try breaking longer sentences into shorter ones and replacing complex wording with clearer alternatives.
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>What this tool checks</h2>
+            <p>
+              This page estimates readability from sentence length and syllable density using a simple browser-based approach.
+              It is useful for quick editing support, even though it is still an estimate rather than a full editorial review.
+            </p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Suggestions</h3>
+            <ul class="list-clean">
+              <li>Keep sentences shorter if your grade level becomes too high.</li>
+              <li>Use simpler wording for pages meant for broad audiences.</li>
+              <li>Check homepage copy, blog intros, and product text with this tool.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="word-counter.html">Word Counter</a></li>
+              <li><a class="mini-link" href="keyword-density-checker.html">Keyword Density Checker</a></li>
+              <li><a class="mini-link" href="meta-tag-generator.html">Meta Tag Generator</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related articles</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="articles.html">What is a good readability score?</a></li>
+              <li><a class="mini-link" href="articles.html">How to write clearer introductions</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Main Tools</h4>
+        <ul>
+          <li><a href="word-counter.html">Word Counter</a></li>
+          <li><a href="readability-checker.html">Readability Checker</a></li>
+          <li><a href="keyword-density-checker.html">Keyword Density Checker</a></li>
+          <li><a href="meta-tag-generator.html">Meta Tag Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const readabilityText = document.getElementById("readabilityText");
+    const clearBtn = document.getElementById("clearBtn");
+    const sampleBtn = document.getElementById("sampleBtn");
+
+    const easeScore = document.getElementById("easeScore");
+    const gradeLevel = document.getElementById("gradeLevel");
+    const wordCount = document.getElementById("wordCount");
+    const sentenceCount = document.getElementById("sentenceCount");
+    const avgSentenceLength = document.getElementById("avgSentenceLength");
+    const syllableCount = document.getElementById("syllableCount");
+    const difficultyLabel = document.getElementById("difficultyLabel");
+    const readingTip = document.getElementById("readingTip");
+
+    function countSyllables(word) {
+      const cleaned = word.toLowerCase().replace(/[^a-z]/g, "");
+      if (!cleaned) return 0;
+      if (cleaned.length <= 3) return 1;
+
+      const vowels = cleaned.match(/[aeiouy]+/g);
+      let count = vowels ? vowels.length : 1;
+
+      if (cleaned.endsWith("e")) count--;
+      if (cleaned.endsWith("le") && cleaned.length > 2) count++;
+      if (count < 1) count = 1;
+
+      return count;
+    }
+
+    function getDifficulty(score) {
+      if (score >= 90) return "Very Easy";
+      if (score >= 80) return "Easy";
+      if (score >= 70) return "Fairly Easy";
+      if (score >= 60) return "Standard";
+      if (score >= 50) return "Fairly Difficult";
+      if (score >= 30) return "Difficult";
+      return "Very Hard";
+    }
+
+    function getTip(score, avgSentence) {
+      if (score >= 70) return "Looks clear";
+      if (avgSentence > 20) return "Shorten sentences";
+      if (score < 50) return "Use simpler words";
+      return "Revise for clarity";
+    }
+
+    function updateReadability() {
+      const text = readabilityText.value.trim();
+      const words = text ? text.split(/\s+/).filter(Boolean) : [];
+      const sentences = text
+        ? text.split(/[.!?]+/).map(item => item.trim()).filter(Boolean)
+        : [];
+
+      const totalWords = words.length;
+      const totalSentences = sentences.length || 1;
+
+      let totalSyllables = 0;
+      words.forEach(word => {
+        totalSyllables += countSyllables(word);
+      });
+
+      const avgWordsSentence = totalWords > 0 ? (totalWords / totalSentences) : 0;
+      const avgSyllablesWord = totalWords > 0 ? (totalSyllables / totalWords) : 0;
+
+      let flesch = 0;
+      let fkGrade = 0;
+
+      if (totalWords > 0) {
+        flesch = 206.835 - (1.015 * avgWordsSentence) - (84.6 * avgSyllablesWord);
+        fkGrade = (0.39 * avgWordsSentence) + (11.8 * avgSyllablesWord) - 15.59;
+      }
+
+      const roundedFlesch = totalWords > 0 ? flesch.toFixed(1) : 0;
+      const roundedGrade = totalWords > 0 ? Math.max(0, fkGrade).toFixed(1) : 0;
+      const difficulty = totalWords > 0 ? getDifficulty(flesch) : "-";
+      const tip = totalWords > 0 ? getTip(flesch, avgWordsSentence) : "-";
+
+      easeScore.textContent = roundedFlesch;
+      gradeLevel.textContent = roundedGrade;
+      wordCount.textContent = totalWords;
+      sentenceCount.textContent = totalWords > 0 ? sentences.length : 0;
+      avgSentenceLength.textContent = totalWords > 0 ? avgWordsSentence.toFixed(1) : 0;
+      syllableCount.textContent = totalSyllables;
+      difficultyLabel.textContent = difficulty;
+      readingTip.textContent = tip;
+    }
+
+    readabilityText.addEventListener("input", updateReadability);
+
+    clearBtn.addEventListener("click", function () {
+      readabilityText.value = "";
+      updateReadability();
+      readabilityText.focus();
+    });
+
+    sampleBtn.addEventListener("click", function () {
+      readabilityText.value = "Good web writing is easy to scan, clear to understand, and direct in tone. Shorter sentences usually make reading easier. When a paragraph becomes too dense, readers lose momentum and often stop paying attention. Simple language does not mean weak language. It means the message reaches more people without confusion.";
+      updateReadability();
+      readabilityText.focus();
+    });
+
+    updateReadability();
+  </script>
+</body>
+</html>

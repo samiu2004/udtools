@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | UD Marketing Tools</title>
+  <meta name="description" content="Contact UD Marketing Tools for questions, suggestions, feedback, and tool-related inquiries through the official contact form." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">Browse Tools</a>
+        <a href="articles.html" class="btn btn-primary">Read Guides</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Get in touch with UD Marketing Tools.</h1>
+        <p>
+          Use the form below for feedback, suggestions, questions, tool issues, or general communication related to the site and its content.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <h2>Send a message</h2>
+            <p class="muted">
+              This contact form is connected through Formspree for static-site form handling, which works well with Cloudflare Pages deployments. [web:62][web:65]
+            </p>
+
+            <form action="https://formspree.io/f/xykvdaja" method="post" class="contact-form">
+              <input type="hidden" name="subject" value="New message from UD Marketing Tools contact form" />
+
+              <div class="form-group">
+                <label for="name">Full name</label>
+                <input id="name" name="name" class="tool-input" type="text" placeholder="Your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input id="email" name="email" class="tool-input" type="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic" class="tool-input" required>
+                  <option value="">Select a topic</option>
+                  <option value="general-question">General question</option>
+                  <option value="tool-feedback">Tool feedback</option>
+                  <option value="bug-report">Bug report</option>
+                  <option value="article-suggestion">Article suggestion</option>
+                  <option value="business-inquiry">Business inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="tool-input" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <div class="hero-actions" style="margin-bottom:0;">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <a href="tools.html" class="btn btn-secondary">Back to Tools</a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>What to use this for</h3>
+            <ul class="list-clean">
+              <li>Report a tool issue or error.</li>
+              <li>Suggest a new tool or article topic.</li>
+              <li>Share feedback about design or usability.</li>
+              <li>Send a business or collaboration inquiry.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Before you send</h3>
+            <ul class="list-clean">
+              <li>Be clear about which page or tool you mean.</li>
+              <li>If reporting an issue, mention what happened.</li>
+              <li>If suggesting a tool, explain the real use case.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related pages</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="about.html">About the project</a></li>
+              <li><a class="mini-link" href="tools.html">Browse tools</a></li>
+              <li><a class="mini-link" href="articles.html">Read articles</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="card card-pad center">
+          <span class="eyebrow">Communication</span>
+          <h2 class="section-title">Clear feedback helps improve the site faster.</h2>
+          <p class="section-desc" style="margin-inline:auto;">
+            The platform is still growing, so useful suggestions, bug reports, and practical requests can directly support better tools and better content.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Main Tools</h4>
+        <ul>
+          <li><a href="word-counter.html">Word Counter</a></li>
+          <li><a href="readability-checker.html">Readability Checker</a></li>
+          <li><a href="keyword-density-checker.html">Keyword Density Checker</a></li>
+          <li><a href="meta-tag-generator.html">Meta Tag Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

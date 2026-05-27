@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Generator | UD Marketing Tools</title>
+  <meta name="description" content="Generate QR codes for URLs, text, contact details, and campaign links with this free browser-based QR Code Generator." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/gh/davidshimjs/qrcodejs/qrcode.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">Back to Tools</a>
+        <a href="qr-barcode-scanner.html" class="btn btn-primary">Open Scanner</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Utility Tool</span>
+        <h1>Generate QR codes for links, text, and practical campaign use.</h1>
+        <p>
+          Create a QR code instantly in your browser for URLs, short messages, landing pages, contact sharing, or offline-to-online marketing material.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <div class="tool-panel-head">
+              <h2>QR Code Generator</h2>
+              <p class="muted">
+                Paste a link or enter text, choose the QR size, and generate your code.
+              </p>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group full-span">
+                <label for="qrText">URL or text</label>
+                <textarea id="qrText" class="tool-input" rows="6" placeholder="Enter a URL, landing page link, short text, phone number, or campaign link...">https://udmarketing.online/</textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="qrSize">QR size</label>
+                <select id="qrSize" class="tool-input">
+                  <option value="160">160 x 160</option>
+                  <option value="220" selected>220 x 220</option>
+                  <option value="280">280 x 280</option>
+                  <option value="340">340 x 340</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="downloadName">Download name</label>
+                <input id="downloadName" class="tool-input" type="text" value="udmarketing-qr" placeholder="qr-code-file" />
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-top:24px; margin-bottom:0;">
+              <button id="generateBtn" class="btn btn-primary" type="button">Generate QR Code</button>
+              <button id="downloadBtn" class="btn btn-secondary" type="button">Download PNG</button>
+              <button id="clearBtn" class="btn btn-secondary" type="button">Clear</button>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Preview</h3>
+            <div id="qrPreviewWrap" class="qr-preview-wrap">
+              <div id="qrcode" class="qrcode-box"></div>
+            </div>
+            <p class="muted" style="margin-top:14px;">
+              The preview updates when you generate a new code.
+            </p>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Common use cases</h3>
+            <ul class="list-clean">
+              <li>Flyers linking to a landing page.</li>
+              <li>Business cards with a website URL.</li>
+              <li>Product labels pointing to details.</li>
+              <li>Campaign posters with trackable links.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Suggested next tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="utm-builder.html">UTM Builder</a></li>
+              <li><a class="mini-link" href="cpc-roas-calculator.html">CPC &amp; ROAS Calculator</a></li>
+              <li><a class="mini-link" href="qr-barcode-scanner.html">QR / Barcode Scanner</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card card-pad soft-card">
+            <h3>Campaign usage</h3>
+            <p class="muted">Generate a QR code from a UTM-tagged link so offline promotions can still be tracked.</p>
+          </article>
+
+          <article class="card card-pad soft-card">
+            <h3>Fast sharing</h3>
+            <p class="muted">Use QR codes for events, forms, menus, notices, or direct mobile access to pages.</p>
+          </article>
+
+          <article class="card card-pad soft-card">
+            <h3>Browser-based</h3>
+            <p class="muted">This tool works directly in the browser without requiring a backend form or login.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Related Tools</h4>
+        <ul>
+          <li><a href="utm-builder.html">UTM Builder</a></li>
+          <li><a href="cpc-roas-calculator.html">CPC &amp; ROAS Calculator</a></li>
+          <li><a href="qr-barcode-scanner.html">QR / Barcode Scanner</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const qrText = document.getElementById('qrText');
+    const qrSize = document.getElementById('qrSize');
+    const downloadName = document.getElementById('downloadName');
+    const generateBtn = document.getElementById('generateBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const clearBtn = document.getElementById('clearBtn');
+    const qrContainer = document.getElementById('qrcode');
+
+    let qrCodeInstance = null;
+
+    function buildQR() {
+      const text = qrText.value.trim();
+      const size = Number(qrSize.value);
+
+      qrContainer.innerHTML = '';
+
+      if (!text) {
+        qrContainer.innerHTML = '<p class="muted">Enter text or a URL to generate a QR code.</p>';
+        return;
+      }
+
+      qrCodeInstance = new QRCode(qrContainer, {
+        text: text,
+        width: size,
+        height: size,
+        colorDark: '#111827',
+        colorLight: '#ffffff',
+        correctLevel: QRCode.CorrectLevel.H
+      });
+    }
+
+    function downloadQR() {
+      const img = qrContainer.querySelector('img');
+      const canvas = qrContainer.querySelector('canvas');
+      const fileBase = (downloadName.value.trim() || 'qr-code').replace(/[^a-z0-9-_]/gi, '-').toLowerCase();
+
+      if (img) {
+        const link = document.createElement('a');
+        link.href = img.src;
+        link.download = fileBase + '.png';
+        link.click();
+        return;
+      }
+
+      if (canvas) {
+        const link = document.createElement('a');
+        link.href = canvas.toDataURL('image/png');
+        link.download = fileBase + '.png';
+        link.click();
+        return;
+      }
+
+      alert('Generate a QR code first.');
+    }
+
+    function clearQR() {
+      qrText.value = '';
+      qrContainer.innerHTML = '<p class="muted">Enter text or a URL to generate a QR code.</p>';
+    }
+
+    generateBtn.addEventListener('click', buildQR);
+    downloadBtn.addEventListener('click', downloadQR);
+    clearBtn.addEventListener('click', clearQR);
+
+    qrSize.addEventListener('change', () => {
+      if (qrText.value.trim()) buildQR();
+    });
+
+    buildQR();
+  </script>
+</body>
+</html>

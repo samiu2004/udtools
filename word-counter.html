@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Counter | UD Marketing Tools</title>
+  <meta name="description" content="Use the UD Marketing Tools word counter to check word count, character count, sentence count, paragraph count, and estimated reading time for any text." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">All Tools</a>
+        <a href="readability-checker.html" class="btn btn-primary">Next Tool</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Writing & SEO Tool</span>
+        <h1>Word Counter</h1>
+        <p>
+          Paste your content to check words, characters, sentences, paragraphs, and estimated reading time.
+          This is useful for blog writing, assignments, landing pages, and content drafts that need quick length checks.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <h2>Count your text instantly</h2>
+            <p class="muted">Type or paste your content below. The results update automatically as the text changes.</p>
+
+            <div class="form-group">
+              <label for="textInput">Your text</label>
+              <textarea id="textInput" class="tool-input" placeholder="Paste your text here..."></textarea>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="clearBtn" class="btn btn-secondary" type="button">Clear Text</button>
+              <button id="sampleBtn" class="btn btn-primary" type="button">Load Example</button>
+            </div>
+
+            <div class="results-grid">
+              <div class="result-box">
+                <strong id="wordCount">0</strong>
+                <span>Words</span>
+              </div>
+              <div class="result-box">
+                <strong id="charCount">0</strong>
+                <span>Characters</span>
+              </div>
+              <div class="result-box">
+                <strong id="charNoSpaceCount">0</strong>
+                <span>Characters without spaces</span>
+              </div>
+              <div class="result-box">
+                <strong id="sentenceCount">0</strong>
+                <span>Sentences</span>
+              </div>
+              <div class="result-box">
+                <strong id="paragraphCount">0</strong>
+                <span>Paragraphs</span>
+              </div>
+              <div class="result-box">
+                <strong id="readingTime">0 min</strong>
+                <span>Reading time</span>
+              </div>
+              <div class="result-box">
+                <strong id="speakingTime">0 min</strong>
+                <span>Speaking time</span>
+              </div>
+              <div class="result-box">
+                <strong id="avgWordsPerSentence">0</strong>
+                <span>Avg. words / sentence</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>Example use</h2>
+            <div class="example-box">
+              A 300-word product description, a 1,200-word article draft, or a university paragraph can all be checked here to understand whether the length feels right before publishing or submitting.
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>How this tool works</h2>
+            <p>
+              The tool reads the text in the textarea and updates the totals in real time whenever the content changes.
+              It separates words by spaces, estimates sentences from punctuation, checks paragraphs from line breaks, and gives a rough reading and speaking time.
+            </p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Suggestions</h3>
+            <ul class="list-clean">
+              <li>Use short paragraphs for better readability.</li>
+              <li>Check long sentences if your average words per sentence feels too high.</li>
+              <li>Pair this with the readability checker after counting the draft.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="readability-checker.html">Readability Checker</a></li>
+              <li><a class="mini-link" href="keyword-density-checker.html">Keyword Density Checker</a></li>
+              <li><a class="mini-link" href="meta-tag-generator.html">Meta Tag Generator</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related articles</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="articles.html">How long should a blog post be?</a></li>
+              <li><a class="mini-link" href="articles.html">What is a good readability score?</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Main Tools</h4>
+        <ul>
+          <li><a href="word-counter.html">Word Counter</a></li>
+          <li><a href="readability-checker.html">Readability Checker</a></li>
+          <li><a href="keyword-density-checker.html">Keyword Density Checker</a></li>
+          <li><a href="meta-tag-generator.html">Meta Tag Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const textInput = document.getElementById("textInput");
+    const clearBtn = document.getElementById("clearBtn");
+    const sampleBtn = document.getElementById("sampleBtn");
+
+    const wordCount = document.getElementById("wordCount");
+    const charCount = document.getElementById("charCount");
+    const charNoSpaceCount = document.getElementById("charNoSpaceCount");
+    const sentenceCount = document.getElementById("sentenceCount");
+    const paragraphCount = document.getElementById("paragraphCount");
+    const readingTime = document.getElementById("readingTime");
+    const speakingTime = document.getElementById("speakingTime");
+    const avgWordsPerSentence = document.getElementById("avgWordsPerSentence");
+
+    function updateCounts() {
+      const text = textInput.value;
+      const trimmed = text.trim();
+
+      const words = trimmed ? trimmed.split(/\s+/).filter(Boolean) : [];
+      const wordTotal = words.length;
+
+      const characters = text.length;
+      const charactersNoSpaces = text.replace(/\s/g, "").length;
+
+      const sentences = trimmed
+        ? trimmed.split(/[.!?]+/).map(item => item.trim()).filter(Boolean).length
+        : 0;
+
+      const paragraphs = trimmed
+        ? trimmed.split(/\n\s*\n/).map(item => item.trim()).filter(Boolean).length
+        : 0;
+
+      const readMinutes = wordTotal > 0 ? Math.max(1, Math.ceil(wordTotal / 200)) : 0;
+      const speakMinutes = wordTotal > 0 ? Math.max(1, Math.ceil(wordTotal / 130)) : 0;
+      const avgSentence = sentences > 0 ? (wordTotal / sentences).toFixed(1) : 0;
+
+      wordCount.textContent = wordTotal;
+      charCount.textContent = characters;
+      charNoSpaceCount.textContent = charactersNoSpaces;
+      sentenceCount.textContent = sentences;
+      paragraphCount.textContent = paragraphs;
+      readingTime.textContent = readMinutes + " min";
+      speakingTime.textContent = speakMinutes + " min";
+      avgWordsPerSentence.textContent = avgSentence;
+    }
+
+    textInput.addEventListener("input", updateCounts);
+
+    clearBtn.addEventListener("click", function () {
+      textInput.value = "";
+      updateCounts();
+      textInput.focus();
+    });
+
+    sampleBtn.addEventListener("click", function () {
+      textInput.value = "UD Marketing Tools helps writers, marketers, and small businesses work faster with practical SEO and content tools. You can check word count, improve readability, analyze keyword use, and create cleaner campaign URLs. The goal is to make useful digital work easier without forcing users into complicated software.";
+      updateCounts();
+      textInput.focus();
+    });
+
+    updateCounts();
+  </script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campaign URL Builder | UD Marketing Tools</title>
+  <meta name="description" content="Create trackable campaign links with UTM parameters using the UD Marketing Tools Campaign URL Builder." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">All Tools</a>
+        <a href="cpc-roas-calculator.html" class="btn btn-primary">Next Tool</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Campaign Tracking Tool</span>
+        <h1>Campaign URL Builder</h1>
+        <p>
+          Build trackable links for email, social posts, ads, and other campaigns by adding UTM parameters to your destination URL.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <h2>Create your trackable link</h2>
+            <p class="muted">Source, medium, and campaign are the core fields most marketers use for campaign tracking. [web:246][web:247]</p>
+
+            <div class="form-group">
+              <label for="baseUrl">Destination URL</label>
+              <input id="baseUrl" class="tool-input" type="text" placeholder="https://example.com/landing-page" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="utmSource">Campaign source</label>
+                <input id="utmSource" class="tool-input" type="text" placeholder="facebook" />
+              </div>
+
+              <div class="form-group">
+                <label for="utmMedium">Campaign medium</label>
+                <input id="utmMedium" class="tool-input" type="text" placeholder="social" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="utmCampaign">Campaign name</label>
+              <input id="utmCampaign" class="tool-input" type="text" placeholder="summer_sale" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="utmTerm">Campaign term (optional)</label>
+                <input id="utmTerm" class="tool-input" type="text" placeholder="running shoes" />
+              </div>
+
+              <div class="form-group">
+                <label for="utmContent">Campaign content (optional)</label>
+                <input id="utmContent" class="tool-input" type="text" placeholder="banner_a" />
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="clearBtn" class="btn btn-secondary" type="button">Clear Fields</button>
+              <button id="sampleBtn" class="btn btn-primary" type="button">Load Example</button>
+            </div>
+
+            <div class="results-grid">
+              <div class="result-box">
+                <strong id="statusText">Waiting</strong>
+                <span>Status</span>
+              </div>
+              <div class="result-box">
+                <strong id="paramCount">0</strong>
+                <span>Parameters added</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>Generated campaign URL</h2>
+            <div class="form-group">
+              <label for="outputUrl">Trackable link</label>
+              <textarea id="outputUrl" class="tool-input" readonly placeholder="Your generated campaign URL will appear here..."></textarea>
+            </div>
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="copyBtn" class="btn btn-primary" type="button">Copy Link</button>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>How it works</h2>
+            <p>
+              The tool adds campaign parameters to the destination URL so analytics platforms can identify where the visit came from and which campaign sent it. Common fields include source, medium, campaign, term, and content. [web:246][web:236][web:250]
+            </p>
+            <div class="example-box">
+              Example: a Facebook ad can use source = facebook, medium = cpc, campaign = summer_sale, and content = image_a.
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Suggestions</h3>
+            <ul class="list-clean">
+              <li>Use lowercase names for cleaner reporting.</li>
+              <li>Keep naming consistent across every campaign.</li>
+              <li>Use content labels to compare ad creatives or placements.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Common fields</h3>
+            <ul class="list-clean">
+              <li><strong>Source:</strong> where traffic came from.</li>
+              <li><strong>Medium:</strong> the channel type, such as email or cpc.</li>
+              <li><strong>Campaign:</strong> the specific promotion or initiative.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="meta-tag-generator.html">Meta Tag Generator</a></li>
+              <li><a class="mini-link" href="cpc-roas-calculator.html">CPC & ROAS Calculator</a></li>
+              <li><a class="mini-link" href="tools.html">All Tools</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Main Tools</h4>
+        <ul>
+          <li><a href="word-counter.html">Word Counter</a></li>
+          <li><a href="readability-checker.html">Readability Checker</a></li>
+          <li><a href="keyword-density-checker.html">Keyword Density Checker</a></li>
+          <li><a href="meta-tag-generator.html">Meta Tag Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const baseUrl = document.getElementById("baseUrl");
+    const utmSource = document.getElementById("utmSource");
+    const utmMedium = document.getElementById("utmMedium");
+    const utmCampaign = document.getElementById("utmCampaign");
+    const utmTerm = document.getElementById("utmTerm");
+    const utmContent = document.getElementById("utmContent");
+
+    const outputUrl = document.getElementById("outputUrl");
+    const statusText = document.getElementById("statusText");
+    const paramCount = document.getElementById("paramCount");
+
+    const clearBtn = document.getElementById("clearBtn");
+    const sampleBtn = document.getElementById("sampleBtn");
+    const copyBtn = document.getElementById("copyBtn");
+
+    function cleanValue(value) {
+      return value.trim().toLowerCase().replace(/\s+/g, "_");
+    }
+
+    function updateCampaignUrl() {
+      const urlValue = baseUrl.value.trim();
+
+      if (!urlValue) {
+        outputUrl.value = "";
+        statusText.textContent = "Waiting";
+        paramCount.textContent = "0";
+        return;
+      }
+
+      try {
+        const url = new URL(urlValue);
+        let count = 0;
+
+        const source = cleanValue(utmSource.value);
+        const medium = cleanValue(utmMedium.value);
+        const campaign = cleanValue(utmCampaign.value);
+        const term = cleanValue(utmTerm.value);
+        const content = cleanValue(utmContent.value);
+
+        if (source) {
+          url.searchParams.set("utm_source", source);
+          count++;
+        }
+        if (medium) {
+          url.searchParams.set("utm_medium", medium);
+          count++;
+        }
+        if (campaign) {
+          url.searchParams.set("utm_campaign", campaign);
+          count++;
+        }
+        if (term) {
+          url.searchParams.set("utm_term", term);
+          count++;
+        }
+        if (content) {
+          url.searchParams.set("utm_content", content);
+          count++;
+        }
+
+        outputUrl.value = url.toString();
+        statusText.textContent = count >= 3 ? "Ready" : "Partial";
+        paramCount.textContent = count;
+      } catch (error) {
+        outputUrl.value = "Please enter a valid full URL, including https://";
+        statusText.textContent = "Invalid URL";
+        paramCount.textContent = "0";
+      }
+    }
+
+    [baseUrl, utmSource, utmMedium, utmCampaign, utmTerm, utmContent].forEach(input => {
+      input.addEventListener("input", updateCampaignUrl);
+    });
+
+    clearBtn.addEventListener("click", function () {
+      baseUrl.value = "";
+      utmSource.value = "";
+      utmMedium.value = "";
+      utmCampaign.value = "";
+      utmTerm.value = "";
+      utmContent.value = "";
+      updateCampaignUrl();
+      baseUrl.focus();
+    });
+
+    sampleBtn.addEventListener("click", function () {
+      baseUrl.value = "https://udmarketing.online/tools";
+      utmSource.value = "facebook";
+      utmMedium.value = "cpc";
+      utmCampaign.value = "summer_sale";
+      utmTerm.value = "seo tools";
+      utmContent.value = "image_a";
+      updateCampaignUrl();
+      baseUrl.focus();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      outputUrl.select();
+      outputUrl.setSelectionRange(0, 99999);
+      document.execCommand("copy");
+      copyBtn.textContent = "Copied";
+      setTimeout(() => {
+        copyBtn.textContent = "Copy Link";
+      }, 1200);
+    });
+
+    updateCampaignUrl();
+  </script>
+</body>
+</html>

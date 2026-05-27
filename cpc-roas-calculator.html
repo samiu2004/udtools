@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPC & ROAS Calculator | UD Marketing Tools</title>
+  <meta name="description" content="Calculate CPC, ROAS, CPA, and conversion rate with a simple browser-based marketing calculator from UD Marketing Tools." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">All Tools</a>
+        <a href="qr-code-generator.html" class="btn btn-primary">Next Tool</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Marketing Calculator</span>
+        <h1>CPC & ROAS Calculator</h1>
+        <p>
+          Enter ad spend, clicks, conversions, and revenue to estimate CPC, CPA, conversion rate, and return on ad spend for your campaign.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <h2>Calculate campaign performance</h2>
+            <p class="muted">The core formulas here use ad spend, clicks, conversions, and revenue to calculate practical marketing metrics. [web:260][web:264]</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="adSpend">Ad spend</label>
+                <input id="adSpend" class="tool-input" type="number" min="0" step="0.01" placeholder="500" />
+              </div>
+
+              <div class="form-group">
+                <label for="clicks">Clicks</label>
+                <input id="clicks" class="tool-input" type="number" min="0" step="1" placeholder="250" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="conversions">Conversions</label>
+                <input id="conversions" class="tool-input" type="number" min="0" step="1" placeholder="20" />
+              </div>
+
+              <div class="form-group">
+                <label for="revenue">Revenue from ads</label>
+                <input id="revenue" class="tool-input" type="number" min="0" step="0.01" placeholder="2000" />
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="clearBtn" class="btn btn-secondary" type="button">Clear Fields</button>
+              <button id="sampleBtn" class="btn btn-primary" type="button">Load Example</button>
+            </div>
+
+            <div class="results-grid">
+              <div class="result-box">
+                <strong id="cpcValue">$0.00</strong>
+                <span>CPC</span>
+              </div>
+              <div class="result-box">
+                <strong id="roasValue">0.00x</strong>
+                <span>ROAS</span>
+              </div>
+              <div class="result-box">
+                <strong id="roasPercent">0%</strong>
+                <span>ROAS %</span>
+              </div>
+              <div class="result-box">
+                <strong id="cpaValue">$0.00</strong>
+                <span>CPA</span>
+              </div>
+              <div class="result-box">
+                <strong id="conversionRate">0%</strong>
+                <span>Conversion rate</span>
+              </div>
+              <div class="result-box">
+                <strong id="profitValue">$0.00</strong>
+                <span>Revenue - spend</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>How the numbers work</h2>
+            <p>
+              CPC is typically calculated as total ad spend divided by total clicks, and ROAS is typically calculated as revenue from ads divided by ad spend. CPA uses ad spend divided by conversions, while conversion rate uses conversions divided by clicks. [web:260][web:257][web:265]
+            </p>
+            <div class="example-box">
+              Example: if you spend 500 and earn 2,000 in tracked revenue, your ROAS is 4.00x, which means 4 units of revenue for every 1 unit of ad spend. [web:258][web:264]
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>When to use it</h2>
+            <p>
+              Use this for quick checks during campaign planning, weekly reporting, ad testing, or budget reviews.
+              It is especially useful when you want a fast answer without opening a spreadsheet.
+            </p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Suggestions</h3>
+            <ul class="list-clean">
+              <li>Use the same attribution method every time you compare campaigns.</li>
+              <li>Do not compare ROAS alone without checking CPA and conversion rate too.</li>
+              <li>Track naming consistency with the Campaign URL Builder.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="campaign-url-builder.html">Campaign URL Builder</a></li>
+              <li><a class="mini-link" href="meta-tag-generator.html">Meta Tag Generator</a></li>
+              <li><a class="mini-link" href="tools.html">All Tools</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related articles</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="articles.html">What is a good ROAS?</a></li>
+              <li><a class="mini-link" href="articles.html">How to read campaign metrics correctly</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Main Tools</h4>
+        <ul>
+          <li><a href="word-counter.html">Word Counter</a></li>
+          <li><a href="readability-checker.html">Readability Checker</a></li>
+          <li><a href="keyword-density-checker.html">Keyword Density Checker</a></li>
+          <li><a href="meta-tag-generator.html">Meta Tag Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const adSpend = document.getElementById("adSpend");
+    const clicks = document.getElementById("clicks");
+    const conversions = document.getElementById("conversions");
+    const revenue = document.getElementById("revenue");
+
+    const cpcValue = document.getElementById("cpcValue");
+    const roasValue = document.getElementById("roasValue");
+    const roasPercent = document.getElementById("roasPercent");
+    const cpaValue = document.getElementById("cpaValue");
+    const conversionRate = document.getElementById("conversionRate");
+    const profitValue = document.getElementById("profitValue");
+
+    const clearBtn = document.getElementById("clearBtn");
+    const sampleBtn = document.getElementById("sampleBtn");
+
+    function toNumber(value) {
+      const num = parseFloat(value);
+      return isNaN(num) ? 0 : num;
+    }
+
+    function formatMoney(value) {
+      return "$" + value.toFixed(2);
+    }
+
+    function updateCalculator() {
+      const spend = toNumber(adSpend.value);
+      const totalClicks = toNumber(clicks.value);
+      const totalConversions = toNumber(conversions.value);
+      const totalRevenue = toNumber(revenue.value);
+
+      const cpc = totalClicks > 0 ? spend / totalClicks : 0;
+      const roas = spend > 0 ? totalRevenue / spend : 0;
+      const roasPct = roas * 100;
+      const cpa = totalConversions > 0 ? spend / totalConversions : 0;
+      const convRate = totalClicks > 0 ? (totalConversions / totalClicks) * 100 : 0;
+      const profit = totalRevenue - spend;
+
+      cpcValue.textContent = formatMoney(cpc);
+      roasValue.textContent = roas.toFixed(2) + "x";
+      roasPercent.textContent = roasPct.toFixed(0) + "%";
+      cpaValue.textContent = formatMoney(cpa);
+      conversionRate.textContent = convRate.toFixed(2) + "%";
+      profitValue.textContent = formatMoney(profit);
+    }
+
+    [adSpend, clicks, conversions, revenue].forEach(input => {
+      input.addEventListener("input", updateCalculator);
+    });
+
+    clearBtn.addEventListener("click", function () {
+      adSpend.value = "";
+      clicks.value = "";
+      conversions.value = "";
+      revenue.value = "";
+      updateCalculator();
+      adSpend.focus();
+    });
+
+    sampleBtn.addEventListener("click", function () {
+      adSpend.value = "500";
+      clicks.value = "250";
+      conversions.value = "20";
+      revenue.value = "2000";
+      updateCalculator();
+      adSpend.focus();
+    });
+
+    updateCalculator();
+  </script>
+</body>
+</html>

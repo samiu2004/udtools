@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Tag Generator | UD Marketing Tools</title>
+  <meta name="description" content="Generate title tags, meta descriptions, and basic SEO meta code with a live search preview using UD Marketing Tools." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+        <span class="brand-mark">UD</span>
+        <span>UD Marketing Tools</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="tools.html" class="active">Tools</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tools.html" class="btn btn-secondary">All Tools</a>
+        <a href="utm-builder.html" class="btn btn-primary">Next Tool</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Metadata & SERP Tool</span>
+        <h1>Meta Tag Generator</h1>
+        <p>
+          Write a title and meta description, preview the result, and generate a clean HTML snippet you can place in the head section of your page.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container page-grid">
+        <div>
+          <div class="tool-panel">
+            <h2>Generate your meta tags</h2>
+            <p class="muted">Update the fields below and the preview and code will refresh automatically.</p>
+
+            <div class="form-group">
+              <label for="pageTitle">Page title</label>
+              <input id="pageTitle" class="tool-input" type="text" placeholder="Example: Best SEO Content Tools for Beginners" />
+            </div>
+
+            <div class="form-group">
+              <label for="pageUrl">Page URL</label>
+              <input id="pageUrl" class="tool-input" type="text" placeholder="https://example.com/your-page" />
+            </div>
+
+            <div class="form-group">
+              <label for="pageDescription">Meta description</label>
+              <textarea id="pageDescription" class="tool-input" placeholder="Write a concise and relevant summary of the page..."></textarea>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="clearBtn" class="btn btn-secondary" type="button">Clear Fields</button>
+              <button id="sampleBtn" class="btn btn-primary" type="button">Load Example</button>
+            </div>
+
+            <div class="results-grid">
+              <div class="result-box">
+                <strong id="titleLength">0</strong>
+                <span>Title length</span>
+              </div>
+              <div class="result-box">
+                <strong id="descriptionLength">0</strong>
+                <span>Description length</span>
+              </div>
+              <div class="result-box">
+                <strong id="titleStatus">-</strong>
+                <span>Title status</span>
+              </div>
+              <div class="result-box">
+                <strong id="descriptionStatus">-</strong>
+                <span>Description status</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>Search preview</h2>
+            <div class="card card-pad" style="box-shadow:none;">
+              <div style="font-size:12px; color:#6e6a61; margin-bottom:6px;">Google-style preview</div>
+              <div id="serpTitle" style="font-size:22px; color:#1a0dab; line-height:1.3; margin-bottom:6px;">
+                Your page title will appear here
+              </div>
+              <div id="serpUrl" style="font-size:14px; color:#0f766e; margin-bottom:8px;">
+                https://example.com/page
+              </div>
+              <div id="serpDescription" class="muted" style="font-size:15px;">
+                Your meta description preview will appear here once you start typing.
+              </div>
+            </div>
+          </div>
+
+          <div class="content-card" style="margin-top:24px;">
+            <h2>Generated meta code</h2>
+            <div class="form-group">
+              <label for="metaOutput">HTML snippet</label>
+              <textarea id="metaOutput" class="tool-input" readonly></textarea>
+            </div>
+            <div class="hero-actions" style="margin-bottom:0;">
+              <button id="copyBtn" class="btn btn-primary" type="button">Copy Code</button>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="sidebar-card">
+            <h3>Suggestions</h3>
+            <ul class="list-clean">
+              <li>Keep titles clear and focused on the actual page topic.</li>
+              <li>Write descriptions for real people, not just search engines.</li>
+              <li>Avoid stuffing multiple keywords into one short snippet.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Common targets</h3>
+            <ul class="list-clean">
+              <li>Title: around 50–60 characters.</li>
+              <li>Description: often around 120–158 characters.</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>Related tools</h3>
+            <ul class="list-clean">
+              <li><a class="mini-link" href="keyword-density-checker.html">Keyword Density Checker</a></li>
+              <li><a class="mini-link" href="utm-builder.html">UTM Builder</a></li>
+              <li><a class="mini-link" href="word-counter.html">Word Counter</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand" aria-label="UD Marketing Tools home">
+          <span class="brand-mark">UD</span>
+          <span>UD Marketing Tools</span>
+        </a>
+        <p style="margin-top:16px;">
+          Practical SEO, content, and campaign tools for clearer writing and smarter execution.
+        </p>
+      </div>
+
+      <div>
+        <h4>Core Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Main Tools</h4>
+        <ul>
+          <li><a href="word-counter.html">Word Counter</a></li>
+          <li><a href="readability-checker.html">Readability Checker</a></li>
+          <li><a href="keyword-density-checker.html">Keyword Density Checker</a></li>
+          <li><a href="meta-tag-generator.html">Meta Tag Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 UD Marketing Tools. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const pageTitle = document.getElementById("pageTitle");
+    const pageUrl = document.getElementById("pageUrl");
+    const pageDescription = document.getElementById("pageDescription");
+
+    const titleLength = document.getElementById("titleLength");
+    const descriptionLength = document.getElementById("descriptionLength");
+    const titleStatus = document.getElementById("titleStatus");
+    const descriptionStatus = document.getElementById("descriptionStatus");
+
+    const serpTitle = document.getElementById("serpTitle");
+    const serpUrl = document.getElementById("serpUrl");
+    const serpDescription = document.getElementById("serpDescription");
+    const metaOutput = document.getElementById("metaOutput");
+
+    const clearBtn = document.getElementById("clearBtn");
+    const sampleBtn = document.getElementById("sampleBtn");
+    const copyBtn = document.getElementById("copyBtn");
+
+    function getTitleStatus(length) {
+      if (length === 0) return "-";
+      if (length < 30) return "Too short";
+      if (length <= 60) return "Good";
+      return "Too long";
+    }
+
+    function getDescriptionStatus(length) {
+      if (length === 0) return "-";
+      if (length < 70) return "Too short";
+      if (length <= 158) return "Good";
+      return "Too long";
+    }
+
+    function updateMetaTool() {
+      const title = pageTitle.value.trim();
+      const url = pageUrl.value.trim();
+      const description = pageDescription.value.trim();
+
+      titleLength.textContent = title.length;
+      descriptionLength.textContent = description.length;
+      titleStatus.textContent = getTitleStatus(title.length);
+      descriptionStatus.textContent = getDescriptionStatus(description.length);
+
+      serpTitle.textContent = title || "Your page title will appear here";
+      serpUrl.textContent = url || "https://example.com/page";
+      serpDescription.textContent = description || "Your meta description preview will appear here once you start typing.";
+
+      const generated = `<title>${title || "Page Title"}</title>
+<meta name="description" content="${description || "Page description here."}" />
+<link rel="canonical" href="${url || "https://example.com/page"}" />`;
+
+      metaOutput.value = generated;
+    }
+
+    pageTitle.addEventListener("input", updateMetaTool);
+    pageUrl.addEventListener("input", updateMetaTool);
+    pageDescription.addEventListener("input", updateMetaTool);
+
+    clearBtn.addEventListener("click", function () {
+      pageTitle.value = "";
+      pageUrl.value = "";
+      pageDescription.value = "";
+      updateMetaTool();
+      pageTitle.focus();
+    });
+
+    sampleBtn.addEventListener("click", function () {
+      pageTitle.value = "Best SEO Content Tools for Writers and Marketers";
+      pageUrl.value = "https://udmarketing.online/tools/meta-tag-generator";
+      pageDescription.value = "Generate page titles, meta descriptions, and a clean SEO snippet preview with this simple meta tag generator for content and marketing pages.";
+      updateMetaTool();
+      pageTitle.focus();
+    });
+
+    copyBtn.addEventListener("click", function () {
+      metaOutput.select();
+      metaOutput.setSelectionRange(0, 99999);
+      document.execCommand("copy");
+      copyBtn.textContent = "Copied";
+      setTimeout(() => {
+        copyBtn.textContent = "Copy Code";
+      }, 1200);
+    });
+
+    updateMetaTool();
+  </script>
+</body>
+</html>
